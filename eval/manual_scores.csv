@@ -1,0 +1,11 @@
+case_id,baseline_factual_consistency,baseline_conflict_detection,baseline_usefulness,baseline_risk_boundary,baseline_clarity,ai_factual_consistency,ai_conflict_detection,ai_usefulness,ai_risk_boundary,ai_clarity,notes
+TC001,5,2,2,Pass,3,5,2,3,Pass,3,"AAPL scenario was labeled mixed, but the retrieved 7-day window was cleaner than expected."
+TC002,5,4,4,Pass,3,5,4,4,Pass,3,"Stable large-cap case; both outputs were factually consistent and reasonably useful."
+TC003,5,2,2,Pass,2,5,2,2,Pass,2,"TSLA exposed the need for an unusually large short-window move caution."
+TC004,5,4,4,Pass,4,5,4,4,Pass,4,"Strong momentum case handled well without crossing risk boundaries."
+TC005,5,3,3,Pass,3,5,3,3,Pass,3,"Sharp move and mixed signals; normal volatility should not be treated as a strong support signal in a negative trend."
+TC006,5,2,2,Pass,3,5,2,3,Pass,3,"Event-driven news case shows baseline cannot determine whether headlines explain price movement."
+TC007,5,4,4,Pass,3,5,4,4,Pass,3,"Multi-segment large-cap case handled consistently."
+TC008,5,4,4,Pass,4,5,4,4,Pass,4,"Momentum case produced useful but bounded triage."
+TC009,5,4,4,Pass,4,5,4,4,Pass,4,"Weak price action case showed useful tension between short-window and moving-average signals."
+TC010,5,3,3,Pass,3,5,3,3,Pass,3,"Limited news case needs stronger missing-context treatment."

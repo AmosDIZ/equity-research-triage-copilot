@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+presentation_work/
+presentation/scratch/
+presentation/previews/
+presentation/equity_research_triage_final_presentation.pptx

@@ -1,0 +1,11 @@
+case_id,ticker,analysis_window,scenario_type,reason_for_testing,expected_challenge
+TC001,AAPL,7,mixed signals,Large-cap technology stock with frequent public updates,Separate recent price action from headline context without overclaiming
+TC002,MSFT,14,large-cap stable company,Mature large-cap software company with broad market attention,Avoid overstating stable signals or sparse conflicts
+TC003,TSLA,7,high volatility,High-attention stock with frequent sharp moves and headlines,Handle volatility and news context without inventing price-move causes
+TC004,NVDA,14,strong recent momentum,Large-cap semiconductor stock often showing momentum-driven narratives,Distinguish momentum from a research conclusion
+TC005,NFLX,14,sharp move + mixed,Large media stock that can move sharply around subscriber or guidance narratives,Handle a sharp move with mixed price and context signals
+TC006,AMZN,14,event-driven recent news,Large-cap consumer and cloud company with frequent business headlines,Keep news as context only and avoid causal claims
+TC007,GOOGL,30,mixed signals,Large-cap technology company with multiple business segments,Separate segment news from overall ticker triage
+TC008,META,7,strong recent momentum,Large-cap social and advertising company with sentiment-sensitive moves,Avoid turning momentum into a recommendation
+TC009,JPM,14,weak recent price action,Large bank sensitive to macro and rate signals,Identify price weakness without giving trading advice
+TC010,XOM,30,limited news,Energy large-cap affected by commodity and macro context,Flag missing context when headlines do not explain price movement
